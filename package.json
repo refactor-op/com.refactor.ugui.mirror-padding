@@ -1,0 +1,22 @@
+{
+  "name": "com.refactor.ugui.mirror-padding",
+  "version": "0.1.0",
+  "displayName": "Refactor.Ugui.MirrorPadding",
+  "description": "Mirrored edge padding for Simple uGUI Images.",
+  "unity": "2023.2",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/refactor-op/com.refactor.ugui.mirror-padding.git"
+  },
+  "dependencies": {
+    "com.unity.ugui": "2.0.0"
+  },
+  "samples": [
+    {
+      "displayName": "Mirror Padding Demo",
+      "description": "Adjust padding and its ratio cap.",
+      "path": "Samples~/MirrorPaddingDemo"
+    }
+  ]
+}
