@@ -1,6 +1,6 @@
 {
   "name": "Refactor.Ugui.MirrorPadding.Editor",
-  "rootNamespace": "Refactor.Ugui.Editor",
+  "rootNamespace": "Refactor.Ugui.MirrorPadding.Editor",
   "references": [
     "Refactor.Ugui.MirrorPadding"
   ],

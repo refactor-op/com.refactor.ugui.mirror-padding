@@ -1,11 +1,11 @@
-using Refactor.Ugui;
 using UnityEditor;
 using UnityEngine;
 using UnityEngine.UI;
+using MirrorPaddingEffect = Refactor.Ugui.MirrorPadding.MirrorPadding;
 
-namespace Refactor.Ugui.Editor
+namespace Refactor.Ugui.MirrorPadding.Editor
 {
-    [CustomEditor(typeof(MirrorPadding))]
+    [CustomEditor(typeof(MirrorPaddingEffect))]
     [CanEditMultipleObjects]
     internal sealed class MirrorPaddingEditor : UnityEditor.Editor
     {
@@ -27,7 +27,7 @@ namespace Refactor.Ugui.Editor
 
             foreach (var item in targets)
             {
-                var image = ((MirrorPadding)item).GetComponent<Image>();
+                var image = ((MirrorPaddingEffect)item).GetComponent<Image>();
                 if (image != null && image.type == Image.Type.Simple && !image.useSpriteMesh)
                     continue;
 

@@ -1,14 +1,15 @@
 using UnityEngine;
 using UnityEngine.UI;
+using MirrorPaddingEffect = Refactor.Ugui.MirrorPadding.MirrorPadding;
 
-namespace Refactor.Ugui.Demos.MirrorPadding
+namespace Refactor.Ugui.MirrorPadding.Demo
 {
     [DisallowMultipleComponent]
     public sealed class MirrorPaddingDemo : MonoBehaviour
     {
         private Texture2D _texture;
         private Sprite _sprite;
-        private Refactor.Ugui.MirrorPadding _padding;
+        private MirrorPaddingEffect _padding;
 
         private void Start()
         {
@@ -22,7 +23,7 @@ namespace Refactor.Ugui.Demos.MirrorPadding
                 typeof(RectTransform),
                 typeof(CanvasRenderer),
                 typeof(Image),
-                typeof(Refactor.Ugui.MirrorPadding));
+                typeof(MirrorPaddingEffect));
             imageObject.transform.SetParent(canvasObject.transform, false);
             var rect = (RectTransform)imageObject.transform;
             rect.anchorMin = rect.anchorMax = new Vector2(0.5f, 0.5f);
@@ -42,7 +43,7 @@ namespace Refactor.Ugui.Demos.MirrorPadding
             image.type = Image.Type.Simple;
             image.useSpriteMesh = false;
 
-            _padding = imageObject.GetComponent<Refactor.Ugui.MirrorPadding>();
+            _padding = imageObject.GetComponent<MirrorPaddingEffect>();
             _padding.Padding = new Vector2(60f, 60f);
             _padding.MaxPaddingRatio = 0.5f;
         }

@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.UI;
 
-namespace Refactor.Ugui
+namespace Refactor.Ugui.MirrorPadding
 {
     /// <summary>Adds mirrored edge padding to a Simple uGUI Image.</summary>
     /// <remarks>

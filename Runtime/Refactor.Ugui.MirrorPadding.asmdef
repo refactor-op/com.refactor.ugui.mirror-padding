@@ -1,6 +1,6 @@
 {
   "name": "Refactor.Ugui.MirrorPadding",
-  "rootNamespace": "Refactor.Ugui",
+  "rootNamespace": "Refactor.Ugui.MirrorPadding",
   "references": [
     "UnityEngine.UI"
   ],
