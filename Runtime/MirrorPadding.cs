@@ -3,14 +3,10 @@ using UnityEngine.UI;
 
 namespace Refactor.Ugui.MirrorPadding
 {
-    /// <summary>Adds mirrored edge padding to a Simple uGUI Image.</summary>
-    /// <remarks>
-    /// Requires <see cref="Image.Type.Simple"/> with Use Sprite Mesh disabled. Other Image types are
-    /// left unchanged because they generate different mesh topology.
-    /// </remarks>
+
     [DisallowMultipleComponent]
     [RequireComponent(typeof(Image))]
-    // Continue uGUI's built-in Effects order: Shadow 80, Outline 81, Position As UV1 82.
+
     [AddComponentMenu("UI/Effects/Mirror Padding", 83)]
     public sealed class MirrorPadding : BaseMeshEffect
     {
@@ -21,7 +17,6 @@ namespace Refactor.Ugui.MirrorPadding
         [Tooltip("Caps each side at this fraction of the Image rect; 0.5 at most doubles its full size.")]
         private float maxPaddingRatio = 0.5f;
 
-        /// <summary>Gets or sets symmetric reflected padding: X on left and right, Y on bottom and top, in local units.</summary>
         public Vector2 Padding
         {
             get => padding;
@@ -36,7 +31,6 @@ namespace Refactor.Ugui.MirrorPadding
             }
         }
 
-        /// <summary>Gets or sets each side's limit as a clamped 0–1 fraction of the corresponding Image axis.</summary>
         public float MaxPaddingRatio
         {
             get => maxPaddingRatio;
@@ -51,7 +45,6 @@ namespace Refactor.Ugui.MirrorPadding
             }
         }
 
-        /// <inheritdoc/>
         public override void ModifyMesh(VertexHelper vertices)
         {
             var image = graphic as Image;
